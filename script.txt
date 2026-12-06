@@ -1,13 +1,18 @@
-Güneydoğu'da, avlulu bir taş evde, iki kadın aynı çatının altında yaşıyor.
-Zehra, on beş yıldır bu evin gelini; çocuğu olmadığı için her gün sessizce suçlanıyor.
-Bir sonbahar sabahı kocası Hasan, eve on dokuz yaşında bir kuma getiriyor.
+@-14%,-8Hz Güneydoğu'da... avlulu, taş bir ev.
+@-16%,-9Hz İki kadın. Aynı çatı.
+@-10%,-7Hz Zehra, on beş yıldır bu evin gelini.
+@-13%,-9Hz Çocuğu olmadığı için... her gün, sessizce suçlanıyor.
 
-Gülsüm, babasının borcu karşılığında verilmiş, öğretmen olma hayali olan genç bir kız.
-Zehra onu önce düşman bilir.
-Ama bir gece, damın üstünde, ikisinin de hayallerinin aynı duvarlara çarptığını görür.
+@-8%,-5Hz Bir sonbahar sabahı, kapı açılıyor.
+@-15%,-10Hz Hasan, eve on dokuz yaşında bir kuma getiriyor.
 
-Kaynana Hatice'nin düzeni, ikisini de susturmaya kararlıdır.
-Ve Zehra, on beş yıl sonra ilk kez, kendi sessizliğini bozmaya karar verir.
+@-10%,-6Hz Gülsüm'ü, babasının borcuna karşılık vermişler.
+@-13%,-7Hz Öğretmen olmak istiyordu.
+@-10%,-7Hz Zehra, onu önce düşman bilir.
+@-16%,-10Hz Ama bir gece, damın üstünde... ikisinin de hayallerinin aynı duvarlara çarptığını görür.
 
-Aynı Çatı.
-Kumalığın gölgesinde, iki kadının hikâyesi.
+@-6%,-4Hz Kaynana Hatice'nin düzeni, ikisini de susturmaya kararlı.
+@-18%,-11Hz Ve Zehra... on beş yıl sonra ilk kez... sessizliğini bozmaya karar veriyor.
+
+@-22%,-13Hz Aynı Çatı.
+@-18%,-11Hz Kumalığın gölgesinde... iki kadının hikâyesi.

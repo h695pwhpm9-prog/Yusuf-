@@ -6,6 +6,11 @@ rm -rf out; mkdir -p out
 i=0
 while IFS= read -r line; do
   [ -z "$line" ] && continue
+  rate=-10%; pitch=-7Hz
+  # Satır başında "@HIZ,PERDE " varsa o cümleye özel ayar kullanılır (ör. @-18%,-11Hz)
+  if [[ "$line" == @* ]]; then
+    p="${line%% *}"; p="${p#@}"; rate="${p%%,*}"; pitch="${p##*,}"; line="${line#* }"
+  fi
   i=$((i+1)); n=$(printf "%02d" $i)
-  tts --voice tr-TR-EmelNeural --pitch=-7Hz --rate=-10% --text "$line" --write-media out/l$n.mp3
+  tts --voice tr-TR-EmelNeural --pitch=$pitch --rate=$rate --text "$line" --write-media out/l$n.mp3
 done < script.txt
