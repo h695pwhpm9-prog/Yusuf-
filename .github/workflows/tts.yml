@@ -1,0 +1,19 @@
+name: edge-tts
+on:
+  push:
+    branches: [edge-tts]
+    paths: [script.txt, synth.sh, .github/workflows/tts.yml]
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install edge-tts
+      - name: Synthesize
+        run: bash synth.sh
+      - name: Commit audio back
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A out && git commit -m "voice output" && git push
